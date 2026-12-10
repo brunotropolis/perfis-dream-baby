@@ -280,6 +280,7 @@ var ok=0;function go(){if(ok)return;ok=1;var t=d.createElement('script');t.async
 ['scroll','pointerdown','keydown','touchstart','mousemove'].forEach(function(e){w.addEventListener(e,go,{passive:true,once:true})});
 w.addEventListener('load',function(){setTimeout(go,2500)});})(window,document);
 </script>
+<style>.ab{text-align:center;margin:0 0 18px;border-bottom:1px solid rgba(255,255,255,.14);padding-bottom:16px}.ab h1{font-family:Cardo,serif;color:#fff;font-size:clamp(23px,7vw,27px);line-height:1.16;margin-bottom:8px}.ab h1 em{font-style:normal;color:var(--pink-soft)}.ab p{color:var(--texto-suave);font-size:15px;line-height:1.45;font-weight:500}.ab p strong{color:#fff;font-weight:700}.bichos{display:flex;justify-content:center;gap:4px;margin-bottom:8px}.bichos img{width:56px;height:56px;object-fit:contain}#screen-0 .step-label{margin:0 0 6px}#screen-0 .question-title{font-size:20px;margin-bottom:14px}#screen-0 .option-btn{padding:12px 16px}#quiz-header{min-height:0;padding-top:8px}</style>
 </head>
 <body>
 
@@ -306,6 +307,11 @@ w.addEventListener('load',function(){setTimeout(go,2500)});})(window,document);
 
   <!-- Q1 -->
   <div class="screen" id="screen-0">
+    <div class="ab">
+      <div class="bichos"><img src="/assets/canguru.webp" alt="" width="56" height="56"><img src="/assets/leao.webp" alt="" width="56" height="56"><img src="/assets/coruja.webp" alt="" width="56" height="56"><img src="/assets/suricato.webp" alt="" width="56" height="56"><img src="/assets/coala.webp" alt="" width="56" height="56"></div>
+      <h1>Qual é o perfil<br>de <em>sono do seu bebê</em>?</h1>
+      <p>Responda 5 perguntas e descubra o que fazer para ele dormir melhor, <strong>sem deixar chorar</strong>.</p>
+    </div>
     <p class="step-label">✨ Pergunta 1 de 5</p>
     <h2 class="question-title">Qual é a idade do seu bebê?</h2>
     <div class="options">
