@@ -15,9 +15,9 @@
 <link rel="dns-prefetch" href="https://scripts.converteai.net">
 <link rel="dns-prefetch" href="https://images.converteai.net">
 <link rel="dns-prefetch" href="https://license.vturb.com">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cardo:ital,wght@0,400;0,700;1,400&family=Quicksand:wght@400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cardo:ital,wght@0,400;0,700;1,400&family=Quicksand:wght@400;500;600;700&display=swap"></noscript>
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/cardo-700.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/quicksand-var.woff2" crossorigin>
+<style>@font-face{font-family:'Cardo';font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/cardo-400.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'Cardo';font-style:normal;font-weight:700;font-display:swap;src:url(/assets/fonts/cardo-700.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'Cardo';font-style:italic;font-weight:400;font-display:swap;src:url(/assets/fonts/cardo-400i.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'Quicksand';font-style:normal;font-weight:400 700;font-display:swap;src:url(/assets/fonts/quicksand-var.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}</style>
 <style>
 /* ============================================================
    DREAM BABY — PÁGINA DE RESULTADO DO QUIZ
@@ -581,12 +581,12 @@ trackMeta('ViewContent', {content_name: 'resultado-suricato', content_category: 
 </script>
 <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=2199334337151314&ev=PageView&noscript=1"/></noscript>
 <!-- Microsoft Clarity -->
-<script type="text/javascript">
-(function(c,l,a,r,i,t,y){
-    c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-    t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-    y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-})(window,document,"clarity","script","iea4ittipt");
+<script>
+/* Clarity adiado: entra no 1o toque/rolagem ou 2,5s depois de carregar (mesma receita do mathiasdb) */
+(function(w,d){w.clarity=w.clarity||function(){(w.clarity.q=w.clarity.q||[]).push(arguments)};
+var ok=0;function go(){if(ok)return;ok=1;var t=d.createElement('script');t.async=1;t.src='https://www.clarity.ms/tag/iea4ittipt';d.head.appendChild(t);}
+['scroll','pointerdown','keydown','touchstart','mousemove'].forEach(function(e){w.addEventListener(e,go,{passive:true,once:true})});
+w.addEventListener('load',function(){setTimeout(go,2500)});})(window,document);
 </script>
 </head>
 <body>
@@ -610,12 +610,12 @@ trackMeta('ViewContent', {content_name: 'resultado-suricato', content_category: 
   <div class="wrap">
     <div class="hero-grid">
       <div>
-        <span class="tag tag-laranja reveal">✨ Resultado do seu quiz</span>
+        <span class="tag tag-laranja">✨ Resultado do seu quiz</span>
         <!-- [PERFIL] -->
-        <h1 class="reveal">Você tem um <span class="hl-pink">bebê Suricato</span></h1>
+        <h1>Você tem um <span class="hl-pink">bebê Suricato</span></h1>
 
         <!-- vídeo em destaque logo após o título -->
-        <div class="video-box reveal">
+        <div class="video-box">
           <p class="video-cap-top">🔊 Toque para ouvir o que a Day fala sobre o seu bebê</p>
           <div class="video-frame">
             <vturb-smartplayer id="vid-69d554b895a1d0cd29f91e41" style="display: block; margin: 0 auto; width: 100%; "></vturb-smartplayer>
@@ -623,15 +623,15 @@ trackMeta('ViewContent', {content_name: 'resultado-suricato', content_category: 
         </div>
 
         <!-- [PERFIL] parágrafos de identificação -->
-        <p class="reveal">Não importa se é de dia ou de noite. Não importa se ele está claramente com sono, se está bocejando, esfregando os olhos, irritado. Na hora H, ele não consegue se entregar. É como se o corpo dele quisesse dormir mas a cabeça não deixasse. Ele briga com o sono, resiste, chora, e você fica ali sem saber o que fazer.</p>
-        <p class="reveal"><strong>Não é drama. Não é ele querendo sua atenção. E definitivamente não é você fazendo errado.</strong></p>
-        <p class="reveal">O bebê Suricato tem o sistema nervoso muito sensível e alerta. Ele tem dificuldade real em transitar do estado de vigília para o sono, tanto nas sonecas quanto à noite. Ele precisa de um ambiente e uma rotina muito específicos para conseguir se desligar.</p>
-        <p class="hero-destaque reveal">Isso tem nome. Tem explicação. E tem solução.</p>
+        <p>Não importa se é de dia ou de noite. Não importa se ele está claramente com sono, se está bocejando, esfregando os olhos, irritado. Na hora H, ele não consegue se entregar. É como se o corpo dele quisesse dormir mas a cabeça não deixasse. Ele briga com o sono, resiste, chora, e você fica ali sem saber o que fazer.</p>
+        <p><strong>Não é drama. Não é ele querendo sua atenção. E definitivamente não é você fazendo errado.</strong></p>
+        <p>O bebê Suricato tem o sistema nervoso muito sensível e alerta. Ele tem dificuldade real em transitar do estado de vigília para o sono, tanto nas sonecas quanto à noite. Ele precisa de um ambiente e uma rotina muito específicos para conseguir se desligar.</p>
+        <p class="hero-destaque">Isso tem nome. Tem explicação. E tem solução.</p>
 
       </div>
 
       <!-- [PERFIL] mascote -->
-      <div class="hero-mascote reveal">
+      <div class="hero-mascote">
         <div class="aura"></div>
         <svg class="lua float-slow" viewBox="0 0 100 100" fill="none">
           <path d="M68 8a44 44 0 1 0 24 56A36 36 0 0 1 68 8z" fill="#ffd9bb" opacity=".9"/>
@@ -641,7 +641,7 @@ trackMeta('ViewContent', {content_name: 'resultado-suricato', content_category: 
     </div>
 
     <!-- dica de scroll (só mobile) — convite sutil pra continuar -->
-    <div class="scroll-hint reveal" aria-hidden="true">
+    <div class="scroll-hint" aria-hidden="true">
       <span>Entenda o perfil do seu bebê</span>
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
     </div>
@@ -745,7 +745,7 @@ trackMeta('ViewContent', {content_name: 'resultado-suricato', content_category: 
         <h2 class="reveal">Quem criou <span class="hl-laranja">esse caminho</span></h2>
         <p class="auth-nome reveal">Dayane Dos Anjos</p>
         <p class="auth-cargo reveal">Consultora de sono, amamentação e cuidados com o bebê.</p>
-        <p class="bio reveal">Depois de orientar <strong>mais de 10 mil famílias</strong>, Dayane percebeu que não existe receita única para sono de bebê. Cada perfil tem um padrão diferente, uma dor diferente, e precisa de uma abordagem diferente.</p>
+        <p class="bio reveal">Depois de orientar <strong>mais de 30 mil alunas</strong>, Dayane percebeu que não existe receita única para sono de bebê. Cada perfil tem um padrão diferente, uma dor diferente, e precisa de uma abordagem diferente.</p>
         <!-- [PERFIL] -->
         <p class="bio reveal">Por isso o Dream Baby Pocket foi construído perfil por perfil. O que você vai aprender aqui foi pensado <strong>para o Suricato especificamente</strong>, não para "bebês em geral".</p>
         <p class="bio reveal">Pra Day, <strong>sono é necessidade básica, assim como se alimentar</strong>. E deixar chorar não é o caminho: o bebê aprende tudo o que ensinamos a ele. Com carinho e presença, você pode guiá-lo para uma boa qualidade de sono desde cedo, do mesmo jeito que vai guiá-lo em todas as outras etapas da vida do seu pequeno.</p>
@@ -828,7 +828,7 @@ trackMeta('ViewContent', {content_name: 'resultado-suricato', content_category: 
   <div class="wrap center">
     <h2 class="reveal">O método já resolve. Mas você ainda ganha <span class="hl-pink">três presentes</span>.</h2>
     <!-- [PERFIL] -->
-    <p class="sub reveal" style="margin:0 auto">Para que você tenha tudo que precisa nos momentos mais desafiadores da rotina do Suricato, você também recebe três bônus incríveis sem pagar nada a mais.</p>
+    <p class="sub reveal" style="margin:0 auto">Para que você tenha tudo que precisa nos momentos mais desafiadores da rotina do Suricato, tudo isso vai junto, sem pagar nada a mais.</p>
 
     <div class="bonus-grid">
       <div class="bonus-card b-pink reveal">
@@ -896,7 +896,6 @@ trackMeta('ViewContent', {content_name: 'resultado-suricato', content_category: 
         <div class="incluso"><span class="ck"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M4 12.5l5 5L20 6.5" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Ebook Atividades para Estimular e Gastar Energia</div>
         <div class="incluso"><span class="ck"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M4 12.5l5 5L20 6.5" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Mini Curso A Rotina do Bebê</div>
         <div class="incluso"><span class="ck"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M4 12.5l5 5L20 6.5" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Todos os 5 perfis de sono (super bônus)</div>
-        <div class="incluso"><span class="ck"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M4 12.5l5 5L20 6.5" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>7 dias de garantia incondicional</div>
       </div>
 
       <div class="preco-valor" data-sec="oferta">
